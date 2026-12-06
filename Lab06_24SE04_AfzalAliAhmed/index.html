@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='9' height='9' rx='2' fill='%23f28c28'/%3E%3Crect x='13' y='2' width='9' height='9' rx='2' fill='%23f5a524'/%3E%3Crect x='2' y='13' width='9' height='9' rx='2' fill='%23f5a524'/%3E%3Crect x='13' y='13' width='9' height='9' rx='2' fill='%23e8742a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <div class="titlebar">
+      <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2" y="2" width="9" height="9" rx="2" fill="#f28c28"/>
+        <rect x="13" y="2" width="9" height="9" rx="2" fill="#f5a524"/>
+        <rect x="2" y="13" width="9" height="9" rx="2" fill="#f5a524"/>
+        <rect x="13" y="13" width="9" height="9" rx="2" fill="#e8742a"/>
+      </svg>
+      <span>Calculator</span>
+
+      <!-- Window buttons: they act on the calculator, not the browser -->
+      <div class="window-controls">
+        <button type="button" id="btn-min" title="Minimize" aria-label="Minimize">
+          <svg viewBox="0 0 12 12"><line x1="2" y1="6" x2="10" y2="6"/></svg>
+        </button>
+        <button type="button" id="btn-max" title="Maximize" aria-label="Maximize">
+          <svg class="icon-max" viewBox="0 0 12 12"><rect x="2.5" y="2.5" width="7" height="7"/></svg>
+          <svg class="icon-restore" viewBox="0 0 12 12"><rect x="2" y="4" width="6" height="6"/><polyline points="4,4 4,2 10,2 10,8 8,8"/></svg>
+        </button>
+        <button type="button" id="btn-close" title="Close" aria-label="Close">
+          <svg viewBox="0 0 12 12"><line x1="2" y1="2" x2="10" y2="10"/><line x1="10" y1="2" x2="2" y2="10"/></svg>
+        </button>
+      </div>
+    </div>
+    </div>
+
+    <div class="display" aria-live="polite">
+      <div class="expression" id="expression"></div>
+      <div class="value" id="value">0</div>
+    </div>
+
+    <div class="keys">
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key op" data-key="/">/</button>
+      <button class="key clear" data-key="CE">CE</button>
+
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key op" data-key="*">*</button>
+      <button class="key clear" data-key="C">C</button>
+
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key op" data-key="-">-</button>
+      <button class="key equals" data-key="=">=</button>
+
+      <button class="key zero" data-key="0">0</button>
+      <button class="key" data-key=".">.</button>
+      <button class="key op" data-key="+">+</button>
+    </div>
+  </main>
+
+  <button type="button" class="reopen" id="reopen" hidden>Open calculator</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
