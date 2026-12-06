@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form | Lab 5</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-nav">
+  <header class="navbar">
+    <span class="brand">Lab 5</span>
+    <div class="nav-right" id="loggedInNav" hidden>
+      <span class="nav-user">Hello, <b id="userName"></b></span>
+      <button type="button" class="btn-logout" id="logoutBtn">Logout</button>
+    </div>
+    <div class="nav-right" id="guestNav">
+      <a href="index.html" class="btn-logout">Go to Login</a>
+    </div>
+  </header>
+
+  <main class="card wide">
+    <h1>Registration Form</h1>
+    <p class="subtitle">Fields marked with <span class="required">*</span> are mandatory</p>
+
+    <form id="infoForm" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="firstName">First Name <span class="required">*</span></label>
+          <input type="text" id="firstName" placeholder="First name">
+          <small class="error" id="firstNameError"></small>
+        </div>
+        <div class="field">
+          <label for="lastName">Last Name <span class="required">*</span></label>
+          <input type="text" id="lastName" placeholder="Last name">
+          <small class="error" id="lastNameError"></small>
+        </div>
+      </div>
+
+      <fieldset class="field">
+        <legend>Gender</legend>
+        <label class="option"><input type="radio" name="gender" value="Male" checked> Male</label>
+        <label class="option"><input type="radio" name="gender" value="Female"> Female</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" min="1950-10-01">
+        <small class="error" id="dobError"></small>
+      </div>
+
+      <fieldset class="field">
+        <legend>Hobbies</legend>
+        <label class="option"><input type="checkbox" name="hobby" value="Playing Cricket"> Playing Cricket</label>
+        <label class="option"><input type="checkbox" name="hobby" value="Watching TV"> Watching TV</label>
+        <label class="option"><input type="checkbox" name="hobby" value="Reading Books"> Reading Books</label>
+        <label class="option"><input type="checkbox" name="hobby" value="Listening Music"> Listening Music</label>
+        <label class="option"><input type="checkbox" name="hobby" value="Travelling to New Places"> Travelling to New Places</label>
+      </fieldset>
+
+      <div class="btn-row">
+        <button type="reset" class="btn btn-secondary" id="resetBtn">Reset</button>
+        <button type="submit" class="btn">Submit</button>
+      </div>
+    </form>
+  </main>
+
+  <!-- Information message box -->
+  <div class="overlay" id="messageBox" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+      <div class="dialog-icon">i</div>
+      <h2 id="dialogTitle">Information</h2>
+      <p id="dialogText"></p>
+      <button type="button" class="btn" id="okBtn">OK</button>
+    </div>
+  </div>
+
+  <script src="js/form.js"></script>
+</body>
+</html>

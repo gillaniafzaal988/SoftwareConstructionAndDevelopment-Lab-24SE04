@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Lab 5</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth">
+    <aside class="side">
+      <h2>Join Us</h2>
+      <p>Create a new account in a few seconds.</p>
+      <p class="side-small">Already have an account?</p>
+      <a href="index.html" class="btn-outline">Login</a>
+    </aside>
+
+    <main class="panel">
+      <h1>Create Account</h1>
+      <p class="subtitle">Fill in the details below</p>
+
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name <span class="required">*</span></label>
+          <input type="text" id="fullName" placeholder="Your full name">
+          <small class="error" id="fullNameError"></small>
+        </div>
+
+        <div class="field">
+          <label for="cnic">CNIC <span class="required">*</span></label>
+          <input type="text" id="cnic" placeholder="12345-1234567-1" maxlength="15">
+          <small class="error" id="cnicError"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password <span class="required">*</span></label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="At least 6 characters">
+            <button type="button" class="toggle-pw" data-target="password">Show</button>
+          </div>
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <div class="field">
+          <label for="confirm">Confirm Password <span class="required">*</span></label>
+          <input type="password" id="confirm" placeholder="Re-enter password">
+          <small class="error" id="confirmError"></small>
+        </div>
+
+        <div class="field">
+          <label class="option"><input type="checkbox" id="terms"> I agree to the terms and conditions</label>
+          <small class="error" id="termsError"></small>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+        <p class="message" id="registerMessage"></p>
+      </form>
+
+      <p class="bottom-text mobile-only">Already have an account? <a href="index.html" class="link">Login</a></p>
+    </main>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>
