@@ -1,3 +1,12 @@
+# Lab 5 – Login & Registration Form
+
+## 🔗 [Click here to open the live website](https://gillaniafzaal988.github.io/SoftwareConstructionAndDevelopment-Lab-24SE04/Lab05_24SE04_AfzalAliAhmed/)
+
+**Demo login:** CNIC `12345-1234567-1` | Password `admin123`
+
+- **Q1 – Login page:** `index.html`
+- **Q2 – Form page:** `form.html`
+  
 # Lab 5 – Software Construction & Development
 
 **Department of Software Engineering, UAJK Muzaffarabad**
